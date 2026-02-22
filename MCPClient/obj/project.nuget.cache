@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "+tMn8bXDsuo8REQEk56a2MO0ViuKqPXgNz5/4v+JQ+/8EaHES7SDV7ueyapWALrJr/1s7UvEFZ7ldADTARmgiQ==",
+  "success": true,
+  "projectFilePath": "/home/jai/MCPServer/MCPClient/MCPClient.csproj",
+  "expectedPackageFiles": [
+    "/home/jai/.nuget/packages/microsoft.extensions.ai.abstractions/10.3.0/microsoft.extensions.ai.abstractions.10.3.0.nupkg.sha512",
+    "/home/jai/.nuget/packages/microsoft.extensions.caching.abstractions/10.0.3/microsoft.extensions.caching.abstractions.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/microsoft.extensions.configuration.abstractions/10.0.3/microsoft.extensions.configuration.abstractions.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.3/microsoft.extensions.dependencyinjection.abstractions.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/microsoft.extensions.diagnostics.abstractions/10.0.3/microsoft.extensions.diagnostics.abstractions.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/microsoft.extensions.fileproviders.abstractions/10.0.3/microsoft.extensions.fileproviders.abstractions.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/microsoft.extensions.hosting.abstractions/10.0.3/microsoft.extensions.hosting.abstractions.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.3/microsoft.extensions.logging.abstractions.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/microsoft.extensions.options/10.0.3/microsoft.extensions.options.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/microsoft.extensions.primitives/10.0.3/microsoft.extensions.primitives.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/modelcontextprotocol/0.9.0-preview.2/modelcontextprotocol.0.9.0-preview.2.nupkg.sha512",
+    "/home/jai/.nuget/packages/modelcontextprotocol.core/0.9.0-preview.2/modelcontextprotocol.core.0.9.0-preview.2.nupkg.sha512",
+    "/home/jai/.nuget/packages/system.diagnostics.diagnosticsource/10.0.3/system.diagnostics.diagnosticsource.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/system.io.pipelines/10.0.3/system.io.pipelines.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/system.net.serversentevents/10.0.3/system.net.serversentevents.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/system.text.encodings.web/10.0.3/system.text.encodings.web.10.0.3.nupkg.sha512",
+    "/home/jai/.nuget/packages/system.text.json/10.0.3/system.text.json.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
